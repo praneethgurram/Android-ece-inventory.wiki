@@ -1,0 +1,1 @@
+Welcome to ECE-Inventory Management System Android version. Using this app you scan the database to check the details and present status about an item and can transfer the ownership of the item
